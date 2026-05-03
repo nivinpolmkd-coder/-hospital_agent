@@ -2,3 +2,7 @@
 venv/
 __pycache__/
 *.pyc
+check_db.py
+test_my_app.py
+
+func_test.py
